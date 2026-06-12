@@ -1,0 +1,12 @@
+{
+  "name": "weddingcardpro-license-panel-render-neon",
+  "version": "1.0.0",
+  "description": "Persian online license panel for WeddingCardProComplete - Render + Neon PostgreSQL",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "@neondatabase/serverless": "latest",
+    "dotenv": "latest"
+  },
+  "engines": { "node": ">=18" }
+}
